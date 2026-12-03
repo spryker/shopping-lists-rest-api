@@ -89,6 +89,8 @@ class ShoppingListsRestApiDependencyProvider extends AbstractBundleDependencyPro
     }
 
     /**
+     * @api
+     *
      * @return array<\Spryker\Glue\ShoppingListsRestApiExtension\Dependency\Plugin\RestShoppingListItemsAttributesMapperPluginInterface>
      */
     protected function getRestShoppingListItemsAttributesMapperPlugins(): array
@@ -97,6 +99,8 @@ class ShoppingListsRestApiDependencyProvider extends AbstractBundleDependencyPro
     }
 
     /**
+     * @api
+     *
      * @return array<\Spryker\Glue\ShoppingListsRestApiExtension\Dependency\Plugin\ShoppingListItemRequestMapperPluginInterface>
      */
     protected function getShoppingListItemRequestMapperPlugins(): array
